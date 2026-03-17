@@ -15,11 +15,11 @@ class phone{
         cout << "Storage in GB: " << storage << endl;
     }
 
-    void upgradSpecs(int extraRAM, int extraStorage);
+    void upgradeSpecs(int extraRAM, int extraStorage);
     void displayUpgrade();
 };
 
-void phone::upgradSpecs(int extraRAM, int extraStorage){
+void phone::upgradeSpecs(int extraRAM, int extraStorage){
     RAM += extraRAM;
     storage += extraStorage;
 
@@ -40,7 +40,7 @@ int main(){
     MyPhone.storage = 128;
 
     MyPhone.display();
-    MyPhone.upgradSpecs(4, 128);
+    MyPhone.upgradeSpecs(4, 128);
     MyPhone.displayUpgrade();
 
     return 0;
