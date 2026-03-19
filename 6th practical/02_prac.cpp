@@ -1,39 +1,31 @@
 #include <iostream>
-
 using namespace std;
 
 class Base {
 private:
-    int privateVar = 10; 
+    int privateVar = 10;    
 
-protected:
+protected: 
     int protectedVar = 20; 
 
 public:
-    int publicVar = 30; 
-
-    int getPrivateVar() {
-        return privateVar;
-    }
+    int publicVar = 30;   
 };
 
-class Derived : public Base {
+class Child : public Base {
 public:
-    void showAccess() {        
-        cout << "Public Variable: " << publicVar << endl;
+    void proveChildAccess() {
+        cout << "Accessing Protected: " << protectedVar << endl;
         
-        cout << "Protected Variable: " << protectedVar << endl;
-        
-        cout << "Private Variable (via getter function): " << getPrivateVar() << endl;
     }
 };
 
 int main() {
-    Derived myObject;
+    Child myObj;
 
-    myObject.showAccess();
-    
-    cout << "Public Variable: " << myObject.publicVar << endl;
-    
+    myObj.proveChildAccess();
+
+    cout << "Accessing Public: " << myObj.publicVar << endl;
+
     return 0;
 }
